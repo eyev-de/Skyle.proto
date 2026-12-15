@@ -325,6 +325,16 @@ message IPadOptions {
 		// iPad Air 11-inch (M3)
 		IPad15_3 = 46;
 		IPad15_4 = 47;
+		/// 2026
+		// iPad Air 11-inch (M4)
+		IPad16_8 = 48;
+		IPad16_9 = 49;
+		// iPad Air 13-inch (M4)
+		IPad16_10 = 50;
+		IPad16_11 = 51;
+		// iPad mini (A20 Pro)
+		IPad19_1 = 52;
+		IPad19_2 = 53;
 	}
 	oneof optional_model {
 		iPadModel model = 3;
